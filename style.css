@@ -1,0 +1,15 @@
+.parent-h2{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 0;
+}
+.parent-p{
+     display: flex;
+    justify-content: center;
+    margin-top: 0;
+}
+
+
+h3{
+    margin: 0;
+}
