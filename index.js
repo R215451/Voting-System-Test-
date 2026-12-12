@@ -25,14 +25,16 @@ function getVotes(){
 
         // Now here we have to update UI..
 
-        document.querySelector(".first-ul").innerHTML = suresh.map((student)=>`<li>${student.name} 
-        <button class = "delete-btn" data-id = "${student.id}">Delete</button></li>`).join("");
-        document.querySelector(".second-ul").innerHTML = deepak.map((student)=>`<li>${student.name} 
-        <button class = "delete-btn" data-id = "${student.id}>Delete</button></li>`).join("");
-        document.querySelector(".third-ul").innerHTML = abhik.map((student)=>`<li>${student.name} 
+        document.querySelector(".first-ul").innerHTML = suresh.map((student)=>`<li class = "li-data"> <span>${student.name}</span> 
         <button class = "delete-btn" data-id = "${student.id}">Delete</button></li>`).join("");
 
+        document.querySelector(".second-ul").innerHTML = deepak.map((student)=>`<li class = "li-data"><span>${student.name} </span>
+        <button class = "delete-btn" data-id = "${student.id}">Delete</button></li>`).join("");
 
+        document.querySelector(".third-ul").innerHTML = abhik.map((student)=>`<li class = "li-data"><span>${student.name}</span> 
+        <button class = "delete-btn" data-id = "${student.id}">Delete</button></li>`).join("");
+
+// a61e4471918057ecf31226b67795fe591e61c710
         // Now WE have to update out UI.. or delete student data
 
         document.querySelectorAll("ul").forEach((ul)=>{

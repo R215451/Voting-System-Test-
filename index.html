@@ -8,53 +8,68 @@
 </head>
 <body>
 
-    <div>
-        <h2 class="parent-h2">Class Monitor Votes</h2>
-        <p class="parent-p">Total votes: <span id="total-count">0</span></p>
-    </div>
+       <div class="parent-div">
+                 <div class="child-div">
+                   <div class="h2-p">
+                        <h2 class="parent-h2">Class Monitor Votes</h2>
+                        <p class="parent-p">Total votes: <span id="total-count">0</span></p>
+                    </div>
+                    <!-- // Here form div starts.. -->
 
-    <div style="margin: 50px;">
-        <form onsubmit="handleForm(event)">
-            <label for="username">StudentName</label>
-            <input type="text" name="username" id="username">
+                    <div style="margin: 50px;" class="form-div">
+                            <form onsubmit="handleForm(event)">
+                                <label for="username">StudentName</label>
+                                <input type="text" name="username" id="username">
 
-            <label for="monitor">Choose Monitor</label>
-            <select name="monitor" id="monitor">
-                <option value="suresh">Suresh</option>
-                <option value="deepak">Deepak</option>
-                <option value="abhik">Abhik</option>
-            </select>
-            <button type="submit">
-                Vote
-            </button>
-        </form>
-    </div>
+                                <label for="monitor">Choose Monitor</label>
+                                <select name="monitor" id="monitor">
+                                    <option value="suresh">Suresh</option>
+                                    <option value="deepak">Deepak</option>
+                                    <option value="abhik">Abhik</option>
+                                </select>
+                                <button type="submit">
+                                    Vote
+                                </button>
+                            </form>
+                    </div>
 
-    <div style="margin: 50px;">
-        <div>
-        <h3>Suresh</h3>
-        <p>Total vote: <span id="suresh-count">0</span></p>
-        <ul class="first-ul">
+                    <!-- // here content div starts.. -->
 
-        </ul>
-    </div>
+                    
+                    <div style="margin: 50px;" class="voting-details">
+                        <div>
+                            <h3>Suresh</h3>
+                            <p>Total vote: <span id="suresh-count">0</span></p>
+                            <ul class="first-ul ul-class">
 
-    <div>
-        <h3>Deepak</h3>
-        <p>Total vote: <span id="deepak-count">0</span></p>
-        <ul class="second-ul">
+                            </ul>
+                        </div>
 
-        </ul>
-    </div>
-    <div>
-        <h3>Abhik</h3>
-        <p>Total vote: <span id="abhik-count">0</span></p>
-        <ul class="third-ul">
+                        <div>
+                            <h3>Deepak</h3>
+                            <p>Total vote: <span id="deepak-count">0</span></p>
+                            <ul class="second-ul ul-class">
 
-        </ul>
-    </div>
-    </div>
-    
+                            </ul>
+                        </div>
+
+                        <div>
+                            <h3>Abhik</h3>
+                            <p>Total vote: <span id="abhik-count">0</span></p>
+                            <ul class="third-ul ul-class">
+
+                            </ul>
+                        </div>
+
+                    </div>
+                        
+
+            </div>
+       </div>
+ 
+
+
+
 </body>
 <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
 <script src="index.js">

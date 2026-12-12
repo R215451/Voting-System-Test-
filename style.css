@@ -1,4 +1,4 @@
-.parent-h2{
+/* .parent-h2{
     display: flex;
     justify-content: center;
     margin-bottom: 0;
@@ -7,9 +7,109 @@
      display: flex;
     justify-content: center;
     margin-top: 0;
+} */
+
+
+/* h3{
+    margin: 0;
+     
+} */
+
+
+.parent-div{
+    display: flex;
+    justify-content: center;
+    
+}
+
+.child-div{
+    background: linear-gradient(to right,#2193b0,#6dd5ed);
+    margin: 20px;
+    border-radius: 10px;
+}
+
+.h2-p{
+    text-align: center;
+    margin: 0;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color:  white;
+}
+
+.form-div{
+    background: linear-gradient(to right, #d4fc79,#96e6a1);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+form{
+    padding: 5px;
+}
+
+label{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+form button{
+   display: block;
+   margin-top: 10px;
+   padding: 5px;
+   width: 75px;
+   border-radius: 5px;
+   background-color: blueviolet;
+   color: white;
+   font-family: 'Times New Roman', Times, serif;
+   cursor: pointer;
+}
+
+form input{
+    border-radius: 5px;
+    padding: 5px;
+    border: 1px solid salmon;
+}
+
+form select{
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+
+.h2-p p{
+    padding: 5px;
+    background: linear-gradient(to right, #ff9966,#ff5e62);
+}
+
+.voting-details{
+    background:linear-gradient(to right, #232526,#bdc3c7);
+    padding: 10px;
+    border: 1px solid #ff5e62;
+    border-radius: 10px;
+    color: white;
+}
+
+.voting-details button{
+   margin-top: 10px;
+   padding: 5px;
+   width: 75px;
+   border-radius: 5px;
+   background:linear-gradient(to right, #ff416c, #ff4b2b);
+   color: white;
+   font-family: 'Times New Roman', Times, serif;
+   margin-left: 10px;
 }
 
 
-h3{
-    margin: 0;
+.li-data{
+    list-style-type: none;
+}
+.li-data span{
+    display: inline-block;
+    width: 120px;
+    background:linear-gradient(to right, #000428,#004e92);
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid burlywood;
+}
+
+.voting-details h3{
+    font-family: 'Courier New', Courier, monospace;
 }
